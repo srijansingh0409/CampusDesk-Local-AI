@@ -1,0 +1,34 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "",
+  "cpu_logical": 9,
+  "total_ram_mib": 9967,
+  "backend": "llamacpp",
+  "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "threads": 1,
+  "pages": 214,
+  "passages": 655,
+  "wall_s": 308.5,
+  "benchmark_note": "Five concurrent CPU-only processes, each pinned to a distinct logical CPU and using one inference thread; warmed paired queries; longest worker test time, excluding warm-up. Shared-resource contention and prefix reuse affect latency. RSS per process, not aggregate. Executed in workspace, not applicant laptop. Keyword scores are screening proxies.",
+  "stats": {
+    "baseline": {
+      "questions": 25,
+      "keyword_accuracy": 0.2,
+      "mean_latency_s": 27.780496,
+      "p95_latency_s": 60.9955,
+      "peak_rss_mb": 637.04,
+      "unanswerable_guess_rate": 0.8,
+      "gold_page_citation_rate": 0.45
+    },
+    "grounded": {
+      "questions": 25,
+      "keyword_accuracy": 0.44,
+      "mean_latency_s": 28.184328,
+      "p95_latency_s": 65.7961,
+      "peak_rss_mb": 637.04,
+      "unanswerable_guess_rate": 0.4,
+      "gold_page_citation_rate": 0.3
+    }
+  },
+  "workers": 5
+}

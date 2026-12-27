@@ -1,0 +1,167 @@
+[
+  {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "processor": "",
+    "cpu_logical": 9,
+    "total_ram_mib": 9967,
+    "backend": "llamacpp",
+    "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "threads": 1,
+    "pages": 214,
+    "passages": 655,
+    "wall_s": 308.5,
+    "benchmark_note": "Measured in the execution workspace, not on applicant's laptop. Keyword scores and unanswerable guess flags are screening proxies, not manual semantic scores.",
+    "stats": {
+      "baseline": {
+        "questions": 5,
+        "keyword_accuracy": 0.2,
+        "mean_latency_s": 35.2505,
+        "p95_latency_s": 65.8105,
+        "peak_rss_mb": 637.04,
+        "unanswerable_guess_rate": null,
+        "gold_page_citation_rate": 0.4
+      },
+      "grounded": {
+        "questions": 5,
+        "keyword_accuracy": 0.4,
+        "mean_latency_s": 26.444779999999998,
+        "p95_latency_s": 74.4853,
+        "peak_rss_mb": 637.04,
+        "unanswerable_guess_rate": null,
+        "gold_page_citation_rate": 0.6
+      }
+    }
+  },
+  {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "processor": "",
+    "cpu_logical": 9,
+    "total_ram_mib": 9967,
+    "backend": "llamacpp",
+    "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "threads": 1,
+    "pages": 214,
+    "passages": 655,
+    "wall_s": 252.74,
+    "benchmark_note": "Measured in the execution workspace, not on applicant's laptop. Keyword scores and unanswerable guess flags are screening proxies, not manual semantic scores.",
+    "stats": {
+      "baseline": {
+        "questions": 5,
+        "keyword_accuracy": 0.2,
+        "mean_latency_s": 18.45248,
+        "p95_latency_s": 41.579,
+        "peak_rss_mb": 636.85,
+        "unanswerable_guess_rate": null,
+        "gold_page_citation_rate": 0.4
+      },
+      "grounded": {
+        "questions": 5,
+        "keyword_accuracy": 0.4,
+        "mean_latency_s": 32.08952,
+        "p95_latency_s": 54.2723,
+        "peak_rss_mb": 636.85,
+        "unanswerable_guess_rate": null,
+        "gold_page_citation_rate": 0.2
+      }
+    }
+  },
+  {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "processor": "",
+    "cpu_logical": 9,
+    "total_ram_mib": 9967,
+    "backend": "llamacpp",
+    "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "threads": 1,
+    "pages": 214,
+    "passages": 655,
+    "wall_s": 285.05,
+    "benchmark_note": "Measured in the execution workspace, not on applicant's laptop. Keyword scores and unanswerable guess flags are screening proxies, not manual semantic scores.",
+    "stats": {
+      "baseline": {
+        "questions": 5,
+        "keyword_accuracy": 0.2,
+        "mean_latency_s": 36.22852,
+        "p95_latency_s": 60.9955,
+        "peak_rss_mb": 636.75,
+        "unanswerable_guess_rate": null,
+        "gold_page_citation_rate": 0.4
+      },
+      "grounded": {
+        "questions": 5,
+        "keyword_accuracy": 0.4,
+        "mean_latency_s": 20.77674,
+        "p95_latency_s": 42.9546,
+        "peak_rss_mb": 636.75,
+        "unanswerable_guess_rate": null,
+        "gold_page_citation_rate": 0.2
+      }
+    }
+  },
+  {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "processor": "",
+    "cpu_logical": 9,
+    "total_ram_mib": 9967,
+    "backend": "llamacpp",
+    "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "threads": 1,
+    "pages": 214,
+    "passages": 655,
+    "wall_s": 301.84,
+    "benchmark_note": "Measured in the execution workspace, not on applicant's laptop. Keyword scores and unanswerable guess flags are screening proxies, not manual semantic scores.",
+    "stats": {
+      "baseline": {
+        "questions": 5,
+        "keyword_accuracy": 0.2,
+        "mean_latency_s": 21.194599999999998,
+        "p95_latency_s": 38.8193,
+        "peak_rss_mb": 636.79,
+        "unanswerable_guess_rate": null,
+        "gold_page_citation_rate": 0.6
+      },
+      "grounded": {
+        "questions": 5,
+        "keyword_accuracy": 0.4,
+        "mean_latency_s": 39.16814,
+        "p95_latency_s": 65.7961,
+        "peak_rss_mb": 636.79,
+        "unanswerable_guess_rate": null,
+        "gold_page_citation_rate": 0.2
+      }
+    }
+  },
+  {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "processor": "",
+    "cpu_logical": 9,
+    "total_ram_mib": 9967,
+    "backend": "llamacpp",
+    "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "threads": 1,
+    "pages": 214,
+    "passages": 655,
+    "wall_s": 251.11,
+    "benchmark_note": "Measured in the execution workspace, not on applicant's laptop. Keyword scores and unanswerable guess flags are screening proxies, not manual semantic scores.",
+    "stats": {
+      "baseline": {
+        "questions": 5,
+        "keyword_accuracy": 0.2,
+        "mean_latency_s": 27.77638,
+        "p95_latency_s": 56.1729,
+        "peak_rss_mb": 636.59,
+        "unanswerable_guess_rate": 0.8,
+        "gold_page_citation_rate": null
+      },
+      "grounded": {
+        "questions": 5,
+        "keyword_accuracy": 0.6,
+        "mean_latency_s": 22.44246,
+        "p95_latency_s": 46.1376,
+        "peak_rss_mb": 636.59,
+        "unanswerable_guess_rate": 0.4,
+        "gold_page_citation_rate": null
+      }
+    }
+  }
+]

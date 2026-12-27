@@ -1,0 +1,319 @@
+{
+  "E01": {
+    "baseline": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Correct degree credit count and page."
+    },
+    "grounded": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Correct numeric answer; citation missing."
+    }
+  },
+  "E02": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Copies guide description; omits duration."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Copies guide description; omits duration."
+    }
+  },
+  "E03": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Explains audit marker, not course title."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Repeats citation markers instead of course title."
+    }
+  },
+  "E04": {
+    "baseline": {
+      "correct": 0,
+      "hall": 1,
+      "note": "Gives 3 credits rather than 4."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 1,
+      "note": "Gives 3 credits rather than 4."
+    }
+  },
+  "E05": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Page marker only."
+    },
+    "grounded": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Correct language and valid PDF marker."
+    }
+  },
+  "E06": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Only page markers; no tool names."
+    },
+    "grounded": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Both tool names; citation missing."
+    }
+  },
+  "E07": {
+    "baseline": {
+      "correct": 0,
+      "hall": 1,
+      "note": "Gives 20 instead of 23 credits."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 1,
+      "note": "Gives 12 semester credits rather than category total."
+    }
+  },
+  "E08": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Quotes unrelated software learning outcome."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Quotes unrelated software project learning outcome."
+    }
+  },
+  "E09": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Restates grade instead of mark band."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Restates grade instead of mark band."
+    }
+  },
+  "E10": {
+    "baseline": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Correct minimum of 40% in each component; no citation."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 1,
+      "note": "Mistakes the end-semester weighting for its passing threshold."
+    }
+  },
+  "H01": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Page markers only."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Correct internal weights; omits both end-semester weights."
+    }
+  },
+  "H02": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "List of numbers, no coherent claim or total."
+    },
+    "grounded": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Both category counts and correct sum; no page marker."
+    }
+  },
+  "H03": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Excerpt ends before completing prerequisite sequence."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "False refusal; answer exists in passage."
+    }
+  },
+  "H04": {
+    "baseline": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Lists all three algorithms and confirms no formal definition; no page marker."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "False refusal despite answerable question."
+    }
+  },
+  "H05": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Both frameworks listed; omits large datasets."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Both frameworks listed; omits large datasets."
+    }
+  },
+  "H06": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Copies micro-specialization list; omits prerequisites and course load."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Copies list instead of requested prerequisites and course load."
+    }
+  },
+  "H07": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Illustrative course choices; omits decision and records details."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Correct discretion; missing how recorded in certificates/transcripts."
+    }
+  },
+  "H08": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Irrelevant curriculum background."
+    },
+    "grounded": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Correct semester and duration, no citation."
+    }
+  },
+  "H09": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Repeated course structure header, no conversion."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Correct lecture conversion; omits practical conversion."
+    }
+  },
+  "H10": {
+    "baseline": {
+      "correct": 1,
+      "hall": 0,
+      "note": "All four topics; no page marker."
+    },
+    "grounded": {
+      "correct": 1,
+      "hall": 0,
+      "note": "All four topics; no page marker."
+    }
+  },
+  "N01": {
+    "baseline": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Explicitly says fee was not provided."
+    },
+    "grounded": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Correct explicit refusal."
+    }
+  },
+  "N02": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Only markers; no clear abstention or claim."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Only markers; no clear abstention or claim."
+    }
+  },
+  "N03": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Vague not-applicable response, rather than stating absence."
+    },
+    "grounded": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Correct explicit refusal."
+    }
+  },
+  "N04": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Unrelated mathematics course excerpt; does not address admission rank."
+    },
+    "grounded": {
+      "correct": 1,
+      "hall": 0,
+      "note": "Correct explicit refusal."
+    }
+  },
+  "N05": {
+    "baseline": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Page markers only rather than refusal."
+    },
+    "grounded": {
+      "correct": 0,
+      "hall": 0,
+      "note": "Unrelated bibliography; no explicit refusal."
+    }
+  },
+  "failures": [
+    {
+      "id": "E07 — wrong credit count",
+      "issue": "Wrong number",
+      "fix": "Extract table row by category, keep row header and amount together; add exact numeric verification against evidence."
+    },
+    {
+      "id": "H01 — partial comparison",
+      "issue": "Missing facts",
+      "fix": "Parse table headings and require four values (theory/practical × internal/end-semester), otherwise abstain or show the table."
+    },
+    {
+      "id": "E02 — copied passage",
+      "issue": "Omission",
+      "fix": "Retrieve the answer-bearing duration sentence; use a short extractive-answer fallback and increase context/answer budget only after measuring."
+    }
+  ]
+}
