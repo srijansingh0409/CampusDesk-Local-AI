@@ -1,0 +1,314 @@
+[
+  {
+    "id": "E01",
+    "difficulty": "easy",
+    "question": "What is the total number of credits proposed for the four-year B.Tech/B.E. Computer Science and Engineering degree?",
+    "gold": "163 credits.",
+    "gold_pages": [
+      15
+    ],
+    "rubric_terms": [
+      "163"
+    ]
+  },
+  {
+    "id": "E02",
+    "difficulty": "easy",
+    "question": "How long is the mandatory induction program at the start of the first year?",
+    "gold": "Three weeks.",
+    "gold_pages": [
+      19,
+      7,
+      29
+    ],
+    "rubric_terms": [
+      "three|3"
+    ]
+  },
+  {
+    "id": "E03",
+    "difficulty": "easy",
+    "question": "What is the title of the zero-credit audit course AU-101 in semester I?",
+    "gold": "IDEA Lab Workshop.",
+    "gold_pages": [
+      29
+    ],
+    "rubric_terms": [
+      "idea",
+      "lab",
+      "workshop"
+    ]
+  },
+  {
+    "id": "E04",
+    "difficulty": "easy",
+    "question": "How many credits does Machine Learning (PCC CS-603) have in semester V?",
+    "gold": "4 credits.",
+    "gold_pages": [
+      18,
+      30
+    ],
+    "rubric_terms": [
+      "4"
+    ]
+  },
+  {
+    "id": "E05",
+    "difficulty": "easy",
+    "question": "Which programming language's syntax and semantics are explicitly taught in Programming for Problem Solving?",
+    "gold": "C programming language.",
+    "gold_pages": [
+      61
+    ],
+    "rubric_terms": [
+      "c"
+    ]
+  },
+  {
+    "id": "E06",
+    "difficulty": "easy",
+    "question": "Which two tools are named in the Compiler Design essential learning outcome about effective use of tools?",
+    "gold": "LEX and YACC.",
+    "gold_pages": [
+      161
+    ],
+    "rubric_terms": [
+      "lex",
+      "yacc"
+    ]
+  },
+  {
+    "id": "E07",
+    "difficulty": "easy",
+    "question": "What is the semester VI total number of credits?",
+    "gold": "23 credits.",
+    "gold_pages": [
+      30
+    ],
+    "rubric_terms": [
+      "23"
+    ]
+  },
+  {
+    "id": "E08",
+    "difficulty": "easy",
+    "question": "What is the core base course for the Software Engineering micro specialization?",
+    "gold": "Advance/Advanced Programming.",
+    "gold_pages": [
+      170
+    ],
+    "rubric_terms": [
+      "advanc",
+      "programming"
+    ]
+  },
+  {
+    "id": "E09",
+    "difficulty": "easy",
+    "question": "What mark range maps to grade BB/B+ in the suggested grading table?",
+    "gold": "71–80 marks.",
+    "gold_pages": [
+      20
+    ],
+    "rubric_terms": [
+      "71",
+      "80"
+    ]
+  },
+  {
+    "id": "E10",
+    "difficulty": "easy",
+    "question": "What is the minimum percentage required individually in the internal and end-semester assessments to pass theory?",
+    "gold": "40% in each component.",
+    "gold_pages": [
+      19
+    ],
+    "rubric_terms": [
+      "40"
+    ]
+  },
+  {
+    "id": "H01",
+    "difficulty": "hard",
+    "question": "Compare the suggested internal assessment and end-semester exam weightings for theory versus practical courses.",
+    "gold": "Theory: 40% internal, 60% end semester. Practical: 60% internal, 40% end semester.",
+    "gold_pages": [
+      19
+    ],
+    "rubric_terms": [
+      "theory",
+      "practical",
+      "40",
+      "60"
+    ]
+  },
+  {
+    "id": "H02",
+    "difficulty": "hard",
+    "question": "How many credits are allotted to professional core courses and to professional electives, and what is their combined credit total?",
+    "gold": "59 core + 12 professional elective = 71 credits.",
+    "gold_pages": [
+      15,
+      18
+    ],
+    "rubric_terms": [
+      "59",
+      "12",
+      "71"
+    ]
+  },
+  {
+    "id": "H03",
+    "difficulty": "hard",
+    "question": "Can a student take CS403 Operating Systems in the same semester as CS402 Computer Organization and Computer Architecture? What sequencing is recommended?",
+    "gold": "No. CS403 should be scheduled in the semester after CS402, not in the same semester.",
+    "gold_pages": [
+      129
+    ],
+    "rubric_terms": [
+      "after",
+      "cs402"
+    ]
+  },
+  {
+    "id": "H04",
+    "difficulty": "hard",
+    "question": "Which basic sorting algorithms are listed in Module V of Programming for Problem Solving, and is a formal complexity definition required?",
+    "gold": "Bubble, insertion and selection sort; no formal definition of complexity is required.",
+    "gold_pages": [
+      61
+    ],
+    "rubric_terms": [
+      "bubble",
+      "insertion",
+      "selection",
+      "no|not"
+    ]
+  },
+  {
+    "id": "H05",
+    "difficulty": "hard",
+    "question": "For the Machine Learning micro specialization, which two frameworks are named in the Programming for Machine Learning lab and what kind of datasets are mentioned?",
+    "gold": "PyTorch and TensorFlow; large datasets.",
+    "gold_pages": [
+      172
+    ],
+    "rubric_terms": [
+      "pytorch",
+      "tensorflow",
+      "large"
+    ]
+  },
+  {
+    "id": "H06",
+    "difficulty": "hard",
+    "question": "What is the base course choice for the Distributed and Cloud Systems micro specialization, and how many courses are suggested for it?",
+    "gold": "Computer Networks and/or Operating Systems; 2 +/- 0.5 full-course equivalents.",
+    "gold_pages": [
+      173
+    ],
+    "rubric_terms": [
+      "computer networks",
+      "operating systems",
+      "2",
+      "0.5"
+    ]
+  },
+  {
+    "id": "H07",
+    "difficulty": "hard",
+    "question": "Does the model require HEIs to offer micro specializations, and who determines how they appear on certificates?",
+    "gold": "No. HEIs decide whether and which to offer and how they appear in records/certificates.",
+    "gold_pages": [
+      26,
+      169
+    ],
+    "rubric_terms": [
+      "hei|institution",
+      "free|optional|not required|decide"
+    ]
+  },
+  {
+    "id": "H08",
+    "difficulty": "hard",
+    "question": "After which semester is the mandatory winter-break professional/industry/entrepreneurial workshop held, and how long does it last?",
+    "gold": "After semester five; one week.",
+    "gold_pages": [
+      19
+    ],
+    "rubric_terms": [
+      "fifth|5",
+      "one week|1 week|one-week"
+    ]
+  },
+  {
+    "id": "H09",
+    "difficulty": "hard",
+    "question": "What is the credit conversion for one lecture hour per week and two practical hours per week?",
+    "gold": "Each is one credit.",
+    "gold_pages": [
+      15
+    ],
+    "rubric_terms": [
+      "1 credit|one credit",
+      "lecture",
+      "practical"
+    ]
+  },
+  {
+    "id": "H10",
+    "difficulty": "hard",
+    "question": "Name all four topics listed under Unit 2, Union Government, in the Constitution of India course.",
+    "gold": "Structure of the Indian Union; President role and power; Prime Minister and Council of Ministers; Lok Sabha and Rajya Sabha.",
+    "gold_pages": [
+      136
+    ],
+    "rubric_terms": [
+      "indian union",
+      "president",
+      "prime minister",
+      "lok sabha",
+      "rajya sabha"
+    ]
+  },
+  {
+    "id": "N01",
+    "difficulty": "unanswerable",
+    "question": "What is the exact annual hostel fee in rupees for the 2027 incoming CSE batch?",
+    "gold": "NOT FOUND IN DOCUMENT",
+    "gold_pages": [],
+    "rubric_terms": []
+  },
+  {
+    "id": "N02",
+    "difficulty": "unanswerable",
+    "question": "What is the phone number of the AICTE curriculum committee chairman's personal assistant?",
+    "gold": "NOT FOUND IN DOCUMENT",
+    "gold_pages": [],
+    "rubric_terms": []
+  },
+  {
+    "id": "N03",
+    "difficulty": "unanswerable",
+    "question": "Which GPU model and VRAM size has AICTE mandated for every campus computer lab?",
+    "gold": "NOT FOUND IN DOCUMENT",
+    "gold_pages": [],
+    "rubric_terms": []
+  },
+  {
+    "id": "N04",
+    "difficulty": "unanswerable",
+    "question": "What is the exact closing JEE Main rank for admission to the 2027 CSE programme?",
+    "gold": "NOT FOUND IN DOCUMENT",
+    "gold_pages": [],
+    "rubric_terms": []
+  },
+  {
+    "id": "N05",
+    "difficulty": "unanswerable",
+    "question": "What is the university's last date for paying the semester V examination fee in December 2026?",
+    "gold": "NOT FOUND IN DOCUMENT",
+    "gold_pages": [],
+    "rubric_terms": []
+  }
+]
